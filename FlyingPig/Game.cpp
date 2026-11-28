@@ -74,7 +74,9 @@ void Game::Update(sf::RenderWindow& window,float deltaTime, unsigned int row, bo
 void Game::RestartGame(sf::RenderWindow& window, float deltaTime, unsigned int row, bool gameStarted)
 
 {	
-	
+	score = 0;
+	addedScore = true;
+	scoreButton.SetText("Score: 0");
 
 	for (int i = 0; i < pipes.size() - 1; i++) {
 		pipes.pop_front();
